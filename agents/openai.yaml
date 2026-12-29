@@ -1,0 +1,6 @@
+interface:
+  display_name: "Academic Master 3.0"
+  short_description: "跨学科备考、重点提炼、交互自测与智能薄弱点强化"
+  default_prompt: "使用 $academic-master，根据我的课程材料与考试要求，生成高效复习资料并带我进行针对性训练。"
+policy:
+  allow_implicit_invocation: true
