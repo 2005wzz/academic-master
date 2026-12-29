@@ -2,7 +2,9 @@
 
 **Turn course materials into a structured, testable, adaptive study workflow.**
 
-[简体中文](README.md) · [Skill definition](SKILL.md) · [Changelog](CHANGELOG.md) · [MIT License](LICENSE)
+[简体中文](README.md) · [Skill definition](SKILL.md) · [Feedback](https://github.com/2005wzz/academic-master/issues/new/choose) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [MIT License](LICENSE)
+
+**Version 3.0.0 · Instruction-based skill · MIT licensed**
 
 Academic Master is an instruction-based study skill for agents that support the Agent Skills format. It helps turn textbooks, lecture slides, transcripts, exam requirements and mistakes into study guides and targeted practice. It is not a standalone application.
 
@@ -73,9 +75,14 @@ If your host does not install skills, provide the instruction and reference file
 
 The core instructions are currently written in Chinese, but the skill can request English or other output languages. It has no bundled question bank, scripts, credentials or personal learner records. It cannot guarantee exam outcomes or maintain progress across sessions unless the host supports accessible records and the learner authorizes their use. Interactive formats depend on the host. This project is for educational use; it is not a substitute for qualified professional advice.
 
-## Contributing
+## Feedback & contributing
 
-Open an issue with a reproducible prompt, a failure case or suggestions. Pull requests for improved subject modules and learning workflows are welcome. Use synthetic or authorized examples, not private records or unauthorized exam material.
+- [Report a learning issue](https://github.com/2005wzz/academic-master/issues/new?template=skill_feedback.md): include reproducible prompts, expected and actual behavior.
+- [Request a feature](https://github.com/2005wzz/academic-master/issues/new?template=feature_request.md): propose a new subject module, question type or learning workflow.
+- [Browse existing issues](https://github.com/2005wzz/academic-master/issues) before opening a duplicate.
+- Read the [contribution guide](CONTRIBUTING.md) for scope, testing and pull-request guidance.
+
+Use synthetic or authorized examples. Do not disclose personal study records, unauthorized exam content, real patient information or credentials.
 
 ## License
 

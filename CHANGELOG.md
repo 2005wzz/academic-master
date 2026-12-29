@@ -1,5 +1,12 @@
 # 更新记录 / Changelog
 
+## Unreleased
+
+- 完善项目首页的反馈入口与贡献说明。
+- 增加中英双语 Issue 模板、Pull Request 模板及贡献指南。
+- Improve feedback links and add issue/PR templates and contribution guidance.
+- 核心复习逻辑不变 / No changes to the core study workflow.
+
 ## 3.0.0 — 2026-12-29
 
 首个 GitHub 公开版本 / Initial public repository version.

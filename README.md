@@ -2,7 +2,9 @@
 
 **把课程材料变成可理解、可练习、可复测的备考体系。**
 
-[English](README_EN.md) · [Skill 定义](SKILL.md) · [更新记录](CHANGELOG.md) · [MIT License](LICENSE)
+[English](README_EN.md) · [Skill 定义](SKILL.md) · [反馈与建议](https://github.com/2005wzz/academic-master/issues/new/choose) · [参与贡献](CONTRIBUTING.md) · [更新记录](CHANGELOG.md) · [MIT License](LICENSE)
+
+**版本：3.0.0 · 指令型 Skill · MIT 开源**
 
 Academic Master 是一个面向 ChatGPT、Codex 及兼容 Agent Skills 工作流的指令型学习 Skill。它将教材、课件、老师划重点、课堂录音转写、题库和错题整理成适合考试的复习资料，再根据实际答题表现调整训练方式。
 
@@ -112,9 +114,14 @@ academic-master/
 - 个性化弱点分析需要真实的答题反馈；跨会话记录与交互控件取决于所用平台和明确授权。
 - 当前版本以中文指令为主，可按用户要求用其他语言输出。医学、法律等知识仅用于学习，实际专业决策须依据适用规范与专业意见。
 
-## 贡献
+## 反馈与贡献
 
-欢迎通过 Issues 提交可复现的学习场景、误触发、错题反馈或建议，通过 Pull Requests 提交改进。请勿提交包含个人信息、未授权考试材料或真实患者信息的示例。
+- [报告问题 / 学习反馈](https://github.com/2005wzz/academic-master/issues/new?template=skill_feedback.md)：说明你的使用场景、实际结果、期望效果与可复现步骤。
+- [提出新功能](https://github.com/2005wzz/academic-master/issues/new?template=feature_request.md)：建议新的学科模块、题型或复习方式。
+- [查看已有反馈](https://github.com/2005wzz/academic-master/issues)：先查看是否已有相同问题，方便集中讨论。
+- [贡献指南](CONTRIBUTING.md)：了解如何修改 Skill、测试流程与提交 Pull Request。
+
+请使用匿名化或自行构造的示例，不要上传个人学习记录、未授权考试材料、真实患者信息或密钥。
 
 ## 开源协议
 
